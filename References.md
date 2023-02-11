@@ -12,3 +12,4 @@
 - [React](https://reactjs.org/)
 - [Vite](https://vitejs.dev/)
 - [PrimeReact](https://primereact.org/)
+  - [Sakai](https://github.com/primefaces/sakai-react) (free theme, not in use)
