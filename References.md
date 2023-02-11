@@ -1,5 +1,6 @@
 # Nodejs / Typescript
 
+- [tsc-watch](https://www.npmjs.com/package/tsc-watch)
 - [antfu/ni](https://github.com/antfu/ni) - Use the right package manager
 
 # Backend
