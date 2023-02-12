@@ -6,6 +6,7 @@
 # Backend
 
 - [Nestjs](https://nestjs.com/)
+  - [config](https://docs.nestjs.com/techniques/configuration)
 
 # Frontend
 
