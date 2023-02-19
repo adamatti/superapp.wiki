@@ -1,1 +1,2 @@
 - [Business Requirements](https://github.com/adamatti/superapp/wiki/Business-Requirements) - What we are planing for this project
+- [References](https://github.com/adamatti/superapp/wiki/References) - What is in usage for this project
