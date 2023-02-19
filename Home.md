@@ -1,1 +1,1 @@
-Work in progress
+- [Business Requirements](https://github.com/adamatti/superapp/wiki/Business-Requirements) - What we are planing for this project
