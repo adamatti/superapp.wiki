@@ -1,2 +1,3 @@
 - [Business Requirements](https://github.com/adamatti/superapp/wiki/Business-Requirements) - What we are planing for this project
+- [Runtime notes](https://github.com/adamatti/superapp/wiki/Runtime-Notes) - configurations for the running instance
 - [References](https://github.com/adamatti/superapp/wiki/References) - What is in usage for this project
