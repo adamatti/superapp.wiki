@@ -1,5 +1,8 @@
+Disclaimer: I was originally using [github project](https://github.com/users/adamatti/projects/5/views/1), but I think it would be simpler / better to track
+
 # App / Module requirements
 
+- [x] Auth (using firebase today)
 - [ ] Create a simple todo (more like a sandbox)
   - [x] List items 
 - [x] Create a url shortener (similar to [GoLinks](https://www.golinks.io/) ) 
