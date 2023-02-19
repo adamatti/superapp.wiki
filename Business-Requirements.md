@@ -1,8 +1,11 @@
+# App / Module requirements
+
 - [ ] Create a simple todo (more like a sandbox)
   - [x] List items 
 - [x] Create a url shortener (similar to [GoLinks](https://www.golinks.io/) ) 
 - [ ] Create something like [todoist](https://todoist.com/)
   - Why? apply better filters and telegram integration
+  - [ ] Map entities
 - [ ] Create a [feeder](https://feeder.co/) like
   - Sources
     - [ ] Read from linkedin
@@ -11,3 +14,6 @@
     - [ ] Read from rss
   - Implement filters
   - Implement score logic
+- [ ] Integrations
+  - [ ] Integrate with telegram
+  - [ ] Integrate with sendgrid (or other email tool)
