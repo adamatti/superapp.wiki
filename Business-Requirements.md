@@ -3,6 +3,7 @@ Disclaimer: I was originally using [github project](https://github.com/users/ada
 # App / Module requirements
 
 - [x] Auth (using firebase today)
+- [x] Database (using planetscale today)
 - [ ] Create a simple todo (more like a sandbox)
   - [x] List items 
 - [x] Create a url shortener (similar to [GoLinks](https://www.golinks.io/) ) 
