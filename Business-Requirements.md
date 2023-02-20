@@ -18,6 +18,10 @@ Disclaimer: I was originally using [github project](https://github.com/users/ada
     - [ ] Read from rss
   - Implement filters
   - Implement score logic
+- [ ] Chatbot
+  - [x] Dollar of the day
+  - [ ] Dialogflow / Form
+  - [ ] Simple flows
 - [ ] Integrations
-  - [ ] Integrate with telegram
+  - [x] Integrate with telegram
   - [ ] Integrate with sendgrid (or other email tool)
