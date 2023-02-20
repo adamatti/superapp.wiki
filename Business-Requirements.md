@@ -22,6 +22,7 @@ Disclaimer: I was originally using [github project](https://github.com/users/ada
   - [x] Dollar of the day
   - [ ] Dialogflow / Form
   - [ ] Simple flows
+  - [ ] Reminders
 - [ ] Integrations
   - [x] Integrate with telegram
   - [ ] Integrate with sendgrid (or other email tool)
