@@ -26,3 +26,9 @@ Disclaimer: I was originally using [github project](https://github.com/users/ada
 - [ ] Integrations
   - [x] Integrate with telegram
   - [ ] Integrate with sendgrid (or other email tool)
+
+# Bugs
+
+- Backend
+  - [ ] `LoggerService` is not working as expected
+  - [ ] tsconfig -> paths is not working as expected
